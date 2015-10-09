@@ -2,6 +2,8 @@ To login in Dojo-IBL a weSPOT account is needed. You can create your own account
 
 http://wespot-arlearn.appspot.com/Account.jsp
 
+![Register screeen](https://www.evernote.com/l/AUucmsBLMCVPpp3PwsOL4jvaTCQvh2G5Q34B/image.png)
+
 Once you have an account please go to:
 
 http://dojo-ibl.appspot.com/
