@@ -1,4 +1,4 @@
-To login in Dojo-IBL a weSPOT account is needed. You can create you own account in the following link:
+To login in Dojo-IBL a weSPOT account is needed. You can create your own account in the following link:
 
 http://wespot-arlearn.appspot.com/Account.jsp
 
