@@ -8,4 +8,6 @@ Once you have an account please go to:
 
 http://dojo-ibl.appspot.com/
 
+![Login screen](https://www.evernote.com/l/AUsCEJ8W3QZCkYRMl2SBqGOC0xiD2OXtxEwB/image.png)
+
 And if you are not login, you will redirect to the login screen. Use the same credentials and it will be it. 
