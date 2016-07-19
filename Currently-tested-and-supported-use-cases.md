@@ -1,17 +1,16 @@
 
 Interaction script for testing:
-
 - Login
 - Create Inquiry
 - Create Inquiry Phases 1 to 3
+- Change the phase sequence
 - Create Inquiry activities of type
     - Text
     - Question
     - Data Collection
     - Video
 - Move inquiry activities up and down in the sequence in one phase
-- Change the phase sequence
-- Editing Inquiry Structure
+- Editing Inquiry Structure and Activities
     - Modify text activity
         - Edit activity title
         - Edit activity roles
@@ -30,3 +29,24 @@ Interaction script for testing:
         - Assign a role to an activity
         - Assign several roles to an activity
         - Edit sort order
+    - Add a phase to an inquiry
+- Viewing Inquiry Run and working on it
+    - View Run
+    - View phase
+    - View activity
+    - View Actions on Text Activity
+        - Send chat message in inquiry
+        - Read Text activity
+        - Comment on Text acitivity
+        - Reply on comment in Text activity
+        - Delete comment in Text activity
+        - Share comment in chat
+    - View Research Question
+        - Add research question
+        - Comment on research questions
+        - See comment actions from above
+    - View Video Action
+        - View video
+        - Comment on video
+    - View Data collection
+        - Upload file to data collection
