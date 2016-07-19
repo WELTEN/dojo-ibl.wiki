@@ -2,6 +2,7 @@
 Interaction script for testing:
 - Login
 - Create Inquiry
+- Create roles
 - Create Inquiry Phases 1 to 3
 - Change the phase sequence
 - Create Inquiry activities of type
