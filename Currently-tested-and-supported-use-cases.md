@@ -1,8 +1,8 @@
 
 Interaction script for testing:
 
-- Login
-- Create Inquiry
+- Login with weSPOT account system
+- Create a new Inquiry
 - Create Inquiry Phases 1 to 3
 - Create Inquiry activities of type
     - Text
@@ -16,3 +16,4 @@ Interaction script for testing:
     - Edit activity roles
     - Edit activity order
     - Edit activity description
+- Modify Research Question Activity
