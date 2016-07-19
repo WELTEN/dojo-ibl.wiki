@@ -11,15 +11,22 @@ Interaction script for testing:
     - Video
 - Move inquiry activities up and down in the sequence in one phase
 - Change the phase sequence
-- Modify text activity
-    - Edit activity title
-    - Edit activity roles
-    - Edit activity order
-    - Edit activity description
-- Modify Research Question Activity
-    - Edit Title
-    - Edit Description
-- Modify Data Collection Activity
-    - Edit Title
-    - Edit Description
-
+- Editing Inquiry Structure
+    - Modify text activity
+        - Edit activity title
+        - Edit activity roles
+        - Edit activity order
+        - Edit activity description
+        - Edit sort order
+    - Modify Research Question Activity
+        - Edit Title
+        - Edit Description
+        - Edit sort order
+    - Modify Data Collection Activity
+        - Edit Title
+        - Edit Description
+        - Edit sort order
+    - Create a role for the game
+        - Assign a role to an activity
+        - Assign several roles to an activity
+        - Edit sort order
