@@ -22,4 +22,4 @@ Interaction script for testing:
 - Modify Data Collection Activity
     - Edit Title
     - Edit Description
-    - Select the type of data that can be collected
+
