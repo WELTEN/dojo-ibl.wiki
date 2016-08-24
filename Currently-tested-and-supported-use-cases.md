@@ -36,6 +36,7 @@ Interaction script for testing:
     - View activity
     - View Actions on Text Activity
         - Send chat message in inquiry
+             - Chat tested with 3 people sending messages (small stress test)
         - Read Text activity
         - Comment on Text acitivity
         - Reply on comment in Text activity
@@ -50,3 +51,5 @@ Interaction script for testing:
         - Comment on video
     - View Data collection
         - Upload file to data collection
+- View timeline
+    - Read comments as people are writing them (without refreshing)
