@@ -4,6 +4,6 @@
  - Platform: http://dojo-ibl.appspot.com/
 
 **Development version**
- - Platform: http://14.dojo-ibl.appspot.com/
+ - Platform: http://16.dojo-ibl.appspot.com/
  - Login: http://goo.gl/FU5oxF 
 
